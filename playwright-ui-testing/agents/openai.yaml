@@ -1,0 +1,4 @@
+interface:
+  display_name: "Playwright UI Testing"
+  short_description: "TypeScript Playwright UI testing"
+  default_prompt: "Use $playwright-ui-testing to design, implement, or review TypeScript Playwright UI tests for this app."
